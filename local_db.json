@@ -1,0 +1,100 @@
+{
+  "portfolio:fd12d7ae-6159-4eab-aa97-3cc46fdd82b1": [
+    {
+      "id": "b899b3e5-e11b-4a4d-b04d-ee4c9923ee43",
+      "name": "Apple",
+      "investmentAmount": 5999,
+      "currentValue": 6520,
+      "category": "Stocks",
+      "addedAt": "2026-04-24T16:18:32.641Z"
+    }
+  ],
+  "portfolio:2fe73e89-7adc-40b5-8155-2d486706f7b0": [
+    {
+      "id": "116d1834-aafd-479d-a42f-09e5aa252173",
+      "name": "TATA",
+      "investmentAmount": 850,
+      "currentValue": 1000,
+      "category": "Stocks",
+      "addedAt": "2026-04-24T16:51:23.274Z"
+    },
+    {
+      "id": "9a6b1f6e-aa38-4c7a-b2ac-bb70e34f79a3",
+      "name": "Apple",
+      "investmentAmount": 456,
+      "currentValue": 520,
+      "category": "Crypto",
+      "addedAt": "2026-04-24T16:51:42.060Z"
+    }
+  ],
+  "portfolio:c7b01d6c-98fd-41e0-b5f9-11fd3f98ba62": [
+    {
+      "id": "f5fc209a-788e-4848-86b3-10def01233f1",
+      "name": "HSJ",
+      "investmentAmount": 1500,
+      "currentValue": 1950,
+      "category": "Stocks",
+      "addedAt": "2026-04-25T13:59:48.418Z"
+    }
+  ],
+  "user:test2@test.com": {
+    "id": "22d7f391-5e12-4fac-ba87-8f4098dcf8a9",
+    "email": "test2@test.com",
+    "user_metadata": {
+      "name": "Test2"
+    },
+    "password": "password123"
+  },
+  "user:dhruv@gmail.com": {
+    "id": "a3d769f8-f241-4956-bec0-a87152619026",
+    "email": "dhruv@gmail.com",
+    "user_metadata": {
+      "name": "Dhruv Kumar"
+    },
+    "password": "dhruv14"
+  },
+  "portfolio:a3d769f8-f241-4956-bec0-a87152619026": [
+    {
+      "id": "8790583f-257a-43d7-b5f0-058b64a6b460",
+      "name": "Applee",
+      "investmentAmount": 500,
+      "currentValue": 644.99,
+      "category": "Bonds",
+      "addedAt": "2026-04-25T14:52:02.979Z"
+    }
+  ],
+  "user:test@test.com": {
+    "id": "9cffbd7c-e335-4f6b-a1a1-a2268dd316ec",
+    "email": "test@test.com",
+    "user_metadata": {
+      "name": "Test"
+    },
+    "password": "123"
+  },
+  "user:asmita@gmail.com": {
+    "id": "16b8f867-ace3-4671-8593-c6a8f7bb0060",
+    "email": "asmita@gmail.com",
+    "user_metadata": {
+      "name": "Asmita"
+    },
+    "password": "asmita14"
+  },
+  "portfolio:16b8f867-ace3-4671-8593-c6a8f7bb0060": [
+    {
+      "id": "e89aa539-106a-4d72-8e6f-8be452c5e02b",
+      "name": "TATA",
+      "investmentAmount": 1000,
+      "currentValue": 1500,
+      "category": "Stocks",
+      "addedAt": "2026-05-06T14:50:03.727Z"
+    },
+    {
+      "id": "c16d8545-40ec-4e9c-b273-f8c85d2a2ed2",
+      "name": "Apple Stock",
+      "investmentAmount": 1000,
+      "currentValue": 1562,
+      "category": "Stocks",
+      "addedAt": "2026-05-06T15:20:20.886Z"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "version": "4",
+  "specifiers": {
+    "npm:@supabase/supabase-js@2": "2.104.1",
+    "npm:hono@4.12.15": "4.12.15"
+  },
+  "npm": {
+    "@supabase/auth-js@2.104.1": {
+      "integrity": "sha512-pqFnDKekq1isqlqnzqzyJ3mzmho+o+FjfVTqhKY3PFlwj2anx3OPznO1kbo1ZEwD8zg1r4EAFf/7pplLyX0ocQ==",
+      "dependencies": [
+        "tslib"
+      ]
+    },
+    "@supabase/functions-js@2.104.1": {
+      "integrity": "sha512-JjAH4JN9rZzxh4plQnILPrQZXAG6ccoRS6z9hQAGmXpRSwJA+7CWbsDV2R82I8MROlGDsjqj1Ot/cWpTfdf6xg==",
+      "dependencies": [
+        "tslib"
+      ]
+    },
+    "@supabase/phoenix@0.4.0": {
+      "integrity": "sha512-RHSx8bHS02xwfHdAbX5Lpbo6PXbgyf7lTaXTlwtFDPwOIw64NnVRwFAXGojHhjtVYI+PEPNSWwkL90f4agN3bw=="
+    },
+    "@supabase/postgrest-js@2.104.1": {
+      "integrity": "sha512-RqlLpvgXsjcc27fLyHNGm3zN0KDWXbkdTdaFtaEdX83RsTEqH7BAmshH7zoUMml5lL04naUeRjS3B81O6jZcJw==",
+      "dependencies": [
+        "tslib"
+      ]
+    },
+    "@supabase/realtime-js@2.104.1": {
+      "integrity": "sha512-dVJHhFB2ErBd0/2qE9G8CedCrGoAtBfL9Q4zbSMXO7b1Cpld916ljSiX21mURUqijPf1WoPQG4Bp/averUzk/g==",
+      "dependencies": [
+        "@supabase/phoenix",
+        "@types/ws",
+        "tslib",
+        "ws"
+      ]
+    },
+    "@supabase/storage-js@2.104.1": {
+      "integrity": "sha512-2bQaLbkRshctkUVuqamwYZDEd+0cGSc9DY9sjh92DcA5hu1F/1AP8p6gxGr76sgdK9Ngi0rh+2Kdh+uC4hcnGA==",
+      "dependencies": [
+        "iceberg-js",
+        "tslib"
+      ]
+    },
+    "@supabase/supabase-js@2.104.1": {
+      "integrity": "sha512-E0H/CtVmaGjiAy+ieZ5ZB/1EqxXcGdaFaAc23AE5zaYfz6NtCNDcmaEdoGPYMPFH5pE6drGG6e3ljPmkFoGVxQ==",
+      "dependencies": [
+        "@supabase/auth-js",
+        "@supabase/functions-js",
+        "@supabase/postgrest-js",
+        "@supabase/realtime-js",
+        "@supabase/storage-js"
+      ]
+    },
+    "@types/node@22.12.0": {
+      "integrity": "sha512-Fll2FZ1riMjNmlmJOdAyY5pUbkftXslB5DgEzlIuNaiWhXd00FhWxVC/r4yV/4wBb9JfImTu+jiSvXTkJ7F/gA==",
+      "dependencies": [
+        "undici-types"
+      ]
+    },
+    "@types/ws@8.18.1": {
+      "integrity": "sha512-ThVF6DCVhA8kUGy+aazFQ4kXQ7E1Ty7A3ypFOe0IcJV8O/M511G99AW24irKrW56Wt44yG9+ij8FaqoBGkuBXg==",
+      "dependencies": [
+        "@types/node"
+      ]
+    },
+    "hono@4.12.15": {
+      "integrity": "sha512-qM0jDhFEaCBb4TxoW7f53Qrpv9RBiayUHo0S52JudprkhvpjIrGoU1mnnr29Fvd1U335ZFPZQY1wlkqgfGXyLg=="
+    },
+    "iceberg-js@0.8.1": {
+      "integrity": "sha512-1dhVQZXhcHje7798IVM+xoo/1ZdVfzOMIc8/rgVSijRK38EDqOJoGula9N/8ZI5RD8QTxNQtK/Gozpr+qUqRRA=="
+    },
+    "tslib@2.8.1": {
+      "integrity": "sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w=="
+    },
+    "undici-types@6.20.0": {
+      "integrity": "sha512-Ny6QZ2Nju20vw1SRHe3d9jVu6gJ+4e3+MMpqu7pqE5HT6WsTSlce++GQmK5UXS8mzV8DSYHrQH+Xrf2jVcuKNg=="
+    },
+    "ws@8.20.0": {
+      "integrity": "sha512-sAt8BhgNbzCtgGbt2OxmpuryO63ZoDk/sqaB/znQm94T4fCEsy/yV+7CdC1kJhOU9lboAEU7R3kquuycDoibVA=="
+    }
+  },
+  "workspace": {
+    "dependencies": [
+      "npm:@supabase/supabase-js@2",
+      "npm:hono@4.12.15"
+    ],
+    "packageJson": {
+      "dependencies": [
+        "npm:@emotion/react@11.14.0",
+        "npm:@emotion/styled@11.14.1",
+        "npm:@mui/icons-material@7.3.5",
+        "npm:@mui/material@7.3.5",
+        "npm:@popperjs/core@2.11.8",
+        "npm:@radix-ui/react-accordion@1.2.3",
+        "npm:@radix-ui/react-alert-dialog@1.1.6",
+        "npm:@radix-ui/react-aspect-ratio@1.1.2",
+        "npm:@radix-ui/react-avatar@1.1.3",
+        "npm:@radix-ui/react-checkbox@1.1.4",
+        "npm:@radix-ui/react-collapsible@1.1.3",
+        "npm:@radix-ui/react-context-menu@2.2.6",
+        "npm:@radix-ui/react-dialog@1.1.6",
+        "npm:@radix-ui/react-dropdown-menu@2.1.6",
+        "npm:@radix-ui/react-hover-card@1.1.6",
+        "npm:@radix-ui/react-label@2.1.2",
+        "npm:@radix-ui/react-menubar@1.1.6",
+        "npm:@radix-ui/react-navigation-menu@1.2.5",
+        "npm:@radix-ui/react-popover@1.1.6",
+        "npm:@radix-ui/react-progress@1.1.2",
+        "npm:@radix-ui/react-radio-group@1.2.3",
+        "npm:@radix-ui/react-scroll-area@1.2.3",
+        "npm:@radix-ui/react-select@2.1.6",
+        "npm:@radix-ui/react-separator@1.1.2",
+        "npm:@radix-ui/react-slider@1.2.3",
+        "npm:@radix-ui/react-slot@1.1.2",
+        "npm:@radix-ui/react-switch@1.1.3",
+        "npm:@radix-ui/react-tabs@1.1.3",
+        "npm:@radix-ui/react-toggle-group@1.1.2",
+        "npm:@radix-ui/react-toggle@1.1.2",
+        "npm:@radix-ui/react-tooltip@1.1.8",
+        "npm:@supabase/supabase-js@^2.104.1",
+        "npm:@tailwindcss/vite@4.1.12",
+        "npm:@types/react-dom@^19.2.3",
+        "npm:@types/react@^19.2.14",
+        "npm:@vitejs/plugin-react@4.7.0",
+        "npm:canvas-confetti@1.9.4",
+        "npm:class-variance-authority@0.7.1",
+        "npm:clsx@2.1.1",
+        "npm:cmdk@1.1.1",
+        "npm:concurrently@^9.2.1",
+        "npm:date-fns@3.6.0",
+        "npm:deno-bin@^2.2.7",
+        "npm:embla-carousel-react@8.6.0",
+        "npm:input-otp@1.4.2",
+        "npm:lucide-react@0.487.0",
+        "npm:motion@12.23.24",
+        "npm:next-themes@0.4.6",
+        "npm:react-day-picker@8.10.1",
+        "npm:react-dnd-html5-backend@16.0.1",
+        "npm:react-dnd@16.0.1",
+        "npm:react-hook-form@7.55.0",
+        "npm:react-popper@2.3.0",
+        "npm:react-resizable-panels@2.1.7",
+        "npm:react-responsive-masonry@2.7.1",
+        "npm:react-router@7.13.0",
+        "npm:react-slick@0.31.0",
+        "npm:recharts@2.15.2",
+        "npm:sonner@2.0.3",
+        "npm:tailwind-merge@3.2.0",
+        "npm:tailwindcss@4.1.12",
+        "npm:tw-animate-css@1.3.8",
+        "npm:vaul@1.1.2",
+        "npm:vite@6.3.5"
+      ]
+    }
+  }
+}
